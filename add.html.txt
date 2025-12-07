@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Movie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>🎬 Movies App</h2>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="add.html">Add Movie</a>
+        </div>
+    </nav>
+
+    <h1>Add a New Movie</h1>
+
+    <form id="movie-form">
+        <input type="text" id="title" placeholder="Movie Title" required>
+        <input type="text" id="genre" placeholder="Genre" required>
+        <input type="number" id="year" placeholder="Year" required>
+        <input type="text" id="image" placeholder="Image URL (optional)">
+        <button type="submit">Add Movie</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
